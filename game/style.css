@@ -1,0 +1,28 @@
+/* style.css — the page around the canvas. System fonts only: nothing fetched. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #10141f; }
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #e8e0cc;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#stage { width: min(1280px, 100vw); padding: 12px; }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #1a2340;
+  border: 2px solid #c9a86a;
+  border-radius: 4px;
+  cursor: default;
+}
+#help {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #a9a294;
+  margin: 10px 4px 0;
+}
+#help em { color: #ffe6a3; font-style: italic; }
